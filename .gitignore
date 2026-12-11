@@ -1,0 +1,11 @@
+# API keys and local credentials
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+
+# Active configuration belongs on each user's own machine
+opencode.json
+opencode.jsonc
+.opencode/
